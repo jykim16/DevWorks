@@ -1,0 +1,129 @@
+{
+  "formSpec": {
+    "header": {
+      "title": "Spec Builder",
+      "subtitle": "Fill out the details below to generate your specification based on the design doc template."
+    },
+    "questions": [
+      {
+        "id": "executiveSummary",
+        "label": "1. Executive summary/Purpose",
+        "type": "textarea",
+        "rows": 4,
+        "placeholder": "Briefly state the purpose of your project. Identify the decision points for your reviewer. Keep the purpose statement concise, 2-3 sentences.",
+        "context": "This is the most important section that senior stakeholders will read first. Focus on the business value, key decision points, and high-level scope. Keep it concise but compelling - this should convince leadership to read the rest of the document."
+      },
+      {
+        "id": "background",
+        "label": "1.1 Background",
+        "type": "textarea",
+        "rows": 4,
+        "placeholder": "Describe the history that led up to your project or process.",
+        "context": "Provide the historical context that led to this project. Include previous attempts, market changes, customer feedback, or technical debt that created the need. This helps reviewers understand why this project is necessary now."
+      },
+      {
+        "id": "problemStatement",
+        "label": "1.2 Problem statement",
+        "type": "textarea",
+        "rows": 4,
+        "placeholder": "Share the context and data behind your topic and the problem you're trying to solve.",
+        "context": "Clearly articulate the specific problem you're solving. Include quantitative data if available (metrics, user feedback, cost analysis). Explain what's currently broken or missing, and why it matters to the business or users."
+      },
+      {
+        "id": "currentSituation",
+        "label": "1.3 Current situation/Current design",
+        "type": "textarea",
+        "rows": 4,
+        "placeholder": "What is the current functionality of the system? What improvements have been made previously? Did they work?",
+        "context": "Describe the existing system or process that needs improvement. Include what's working well and what's not. Mention previous attempts to solve this problem and why they succeeded or failed. This provides baseline understanding."
+      },
+      {
+        "id": "proposal",
+        "label": "2. Proposal",
+        "type": "textarea",
+        "rows": 6,
+        "placeholder": "Define your goal and ask for approval or other leadership decisions.",
+        "context": "This is where you present your recommended solution and ask for decisions. Be specific about what you're asking for approval on. Include the business case, expected outcomes, and any alternatives you considered. Make the decision points clear."
+      },
+      {
+        "id": "stakeholders",
+        "label": "2.1 Stakeholders",
+        "type": "text",
+        "placeholder": "e.g., 'Clients, Customers, Development Team'",
+        "context": "List all the people and teams who will be affected by or involved in this project. Include internal teams, external customers, partners, and any groups that need to be consulted or informed. This helps identify dependencies and communication needs."
+      },
+      {
+        "id": "supportingData",
+        "label": "2.2 Supporting data",
+        "type": "textarea",
+        "rows": 4,
+        "placeholder": "Use data to make your argument as specific as possible.",
+        "context": "Provide concrete data that supports your proposal. Include metrics, user research, market analysis, cost projections, or performance benchmarks. Use specific numbers and cite sources where possible. This strengthens your business case."
+      },
+      {
+        "id": "userStories",
+        "label": "2.3 User stories",
+        "type": "textarea",
+        "rows": 6,
+        "placeholder": "Share user stories to express requirements.",
+        "context": "Write user stories in the format 'As a [user type], I want [goal] so that [benefit].' Focus on the user's perspective and the value they'll receive. Include acceptance criteria for each story. This helps clarify requirements from the user's viewpoint."
+      },
+      {
+        "id": "architecture",
+        "label": "2.4 Architecture",
+        "type": "textarea",
+        "rows": 6,
+        "placeholder": "Include a description of your proposed solution. You can add diagrams later.",
+        "context": "Describe the high-level technical architecture of your solution. Include system components, data flows, integration points, and key technologies. Explain how the solution addresses the problem and meets the requirements. Keep it at the right level of detail for your audience."
+      },
+      {
+        "id": "functionalRequirements",
+        "label": "3.1 Functional requirements",
+        "type": "textarea",
+        "rows": 6,
+        "placeholder": "Detail the technical requirements for your solution.",
+        "context": "List the specific features and capabilities your system must have. Be detailed but avoid implementation specifics. Include user interactions, data processing, integrations, and business logic. These should be testable and measurable requirements."
+      },
+      {
+        "id": "nonFunctionalRequirements",
+        "label": "3.2 Non-functional requirements",
+        "type": "textarea",
+        "rows": 6,
+        "placeholder": "Describe non-functional aspects like scaling, performance, security, etc.",
+        "context": "Define quality attributes like performance, scalability, security, availability, and maintainability. Include specific metrics (e.g., '99.9% uptime', 'response time under 200ms'). Consider compliance requirements, data retention, and operational constraints."
+      },
+      {
+        "id": "githubLink",
+        "label": "4.1 Github Link",
+        "type": "textarea",
+        "rows": 6,
+        "placeholder": "Share the link to your Github repository.",
+        "context": "Provide the link to your project repository. This allows reviewers to see the actual implementation, code quality, and project structure. Make sure the repository is accessible to your intended audience and contains relevant documentation."
+      }
+    ]
+  },
+  "chatSpec": {
+    "welcomeMessage": "Hello! I'm here to help you build your project specification. As you fill out the form, feel free to ask me any questions.",
+    "responses": {
+      "default": "That's an interesting point. I'll make a note of it. My primary function is to help you focus on the spec, but I appreciate the input!",
+      "keywords": [
+        {
+          "triggers": ["hello", "hi"],
+          "response": "Hello there! How can I assist with your project specification today?"
+        },
+        {
+          "triggers": ["feature", "features"],
+          "response": "That's a great question about features. Remember to list each core feature on a new line in the form for clarity."
+        },
+        {
+          "triggers": ["help", "question"],
+          "response": "Of course, I'm here to help. What do you need assistance with? You can ask about design, technology, or project scope."
+        },
+        {
+          "triggers": ["thanks", "thank you"],
+          "response": "You're welcome! Let me know if anything else comes to mind."
+        }
+      ]
+    }
+  }
+}

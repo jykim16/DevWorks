@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms & AI Chat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Left Column: Forms Interface -->
+        <div class="forms-column">
+            <header class="form-header">
+                <h1>Spec Builder</h1>
+                <p>Fill out the details below to generate your specification.</p>
+            </header>
+            <form class="spec-form">
+                <div class="form-group">
+                    <label for="project-name">Project Name</label>
+                    <input type="text" id="project-name" name="project-name" placeholder="e.g., 'Project Phoenix'">
+                </div>
+                <div class="form-group">
+                    <label for="project-description">Project Description</label>
+                    <textarea id="project-description" name="project-description" rows="4" placeholder="Describe the main objective and purpose of your project."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="target-audience">Target Audience</label>
+                    <input type="text" id="target-audience" name="target-audience" placeholder="e.g., 'Designers, Developers'">
+                </div>
+                <div class="form-group">
+                    <label for="core-features">Core Features</label>
+                    <textarea id="core-features" name="core-features" rows="6" placeholder="List the primary features, one per line."></textarea>
+                </div>
+                 <div class="form-group">
+                    <label for="tech-stack">Technology Stack</label>
+                    <input type="text" id="tech-stack" name="tech-stack" placeholder="e.g., 'React, Node.js, PostgreSQL'">
+                </div>
+            </form>
+        </div>
+
+        <!-- Right Column: AI Chatbot Interface -->
+        <div class="chatbot-column">
+            <div class="chat-history" id="chat-history">
+                <!-- AI Welcome Message -->
+                <div class="chat-message ai-message">
+                    <div class="chat-bubble">
+                        <p>Hello! I'm here to help you build your project specification. As you fill out the form, feel free to ask me any questions.</p>
+                    </div>
+                </div>
+            </div>
+            <footer class="chat-footer">
+                <form class="chat-input-form" id="chat-form">
+                    <input type="text" id="chat-input" placeholder="Ask the AI a question...">
+                    <button type="submit" aria-label="Send message">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M3.478 2.405a.75.75 0 00-.926.94l2.432 7.905H13.5a.75.75 0 010 1.5H4.984l-2.432 7.905a.75.75 0 00.926.94 60.519 60.519 0 0018.445-8.986.75.75 0 000-1.218A60.517 60.517 0 003.478 2.405z" />
+                        </svg>
+                    </button>
+                </form>
+            </footer>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
